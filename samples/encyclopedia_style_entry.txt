@@ -1,0 +1,14 @@
+[Public Domain – illustrative of pre-1931 encyclopaedia style]
+
+ELECTRICITY
+
+Electricity is a form of energy associated with the presence and flow of electric charge.
+In the nineteenth and early twentieth centuries the principal practical applications were the electric telegraph, the telephone, electric lighting, and the electric motor.
+
+The unit of electric current is the ampere; the unit of potential difference is the volt; the unit of resistance is the ohm.
+These units are related by Ohm’s law: the current flowing through a conductor is directly proportional to the potential difference and inversely proportional to the resistance.
+
+Static electricity was known to the ancients (amber, rubbed, attracts light bodies).
+Dynamic electricity and its industrial uses belong almost entirely to the period after 1800.
+
+(End of short illustrative entry.)
