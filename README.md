@@ -84,7 +84,7 @@ All material pointed to here is public domain in the United States for works pub
 Always verify the specific volume’s status and any additional terms on the hosting platform (especially Institutional Books early-access terms).  
 This starter kit itself is released under CC0 / public domain dedication for the documentation and sample scaffolding.
 
-## Next steps you can request
+## TALKIE-PD-02 Corpus Engineering\n\nThe repository now includes an offline-first Python foundation in `talkie_pd/` for rights-gated records, structural text normalization, OCR heuristics, duplicate review candidates, canonical manifests, JSONL exports, and guarded ZIP extraction. Source adapter contracts identify Project Gutenberg, Internet Archive, Institutional Books 1.0, and Common Pile; live catalog discovery and retrieval remain unimplemented and retrieval is denied by default until item-specific rights and terms are verified.\n\nSee `docs/TALKIE_PD_02_ARCHITECTURE.md` for architecture, dry-run usage, security boundaries, testing, and known limitations. Run `python -m unittest discover -s tests -v` for local tests. Inspect a sample without downloading a corpus with `python -m talkie_pd.cli inspect-text samples/elementary_science_excerpt.txt --dry-run`.\n\nTalkie-PD is separate from `5-Senses-Training` and the `5-Senses` framework; neither is a dependency.\n\n## Next steps you can request
 - More sample texts of a particular genre (etiquette manuals, scientific textbooks, encyclopedias, case law, etc.)
 - A minimal BM25 ingestion script tailored to 5-Senses
 - Quantization / local inference notes for talkie-1930 itself
